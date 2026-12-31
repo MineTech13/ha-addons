@@ -1,4 +1,4 @@
-ARG UPSTREAM_VERSION=4.7.0
+ARG UPSTREAM_VERSION=4.8.0
 FROM ghcr.io/xnovosx/ace-lane-bridge:${UPSTREAM_VERSION}
 
 # Re-declare: ARGs set before FROM are not visible after it
