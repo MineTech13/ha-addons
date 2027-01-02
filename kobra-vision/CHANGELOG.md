@@ -41,3 +41,6 @@
 
 ## 4.8.0-0
 - Upstream update to 4.8.0 ([release notes](https://github.com/xNoVoSx/kobra-spoolman/releases/tag/v4.8.0)).
+
+## 4.8.1-0
+- Upstream update to 4.8.1 ([release notes](https://github.com/xNoVoSx/kobra-spoolman/releases/tag/v4.8.1)).
